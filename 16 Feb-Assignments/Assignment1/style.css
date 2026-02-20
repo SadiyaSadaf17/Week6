@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.bg-color{
+    background-color:rgb(226, 226, 238);
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.heading{
+    font-size: 2rem;
+    padding-top: 50px;
+    padding-bottom: 5px;
+}
+.button{
+    border: 0px;
+    height: 40px;
+    width:120px;
+    border-radius: 2px;
+    background-color:rgb(39, 147, 236);
+    color: white;
+    margin-bottom: 20px;
+    margin-top: 10px;
+
+}
+.card{
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    margin-bottom: 50px;
+}
+.button2{
+    background-color: gray;
+    height: 40px;
+    width: 90px;
+    border-radius: 2px;
+    margin-top: 10px;
+    border: 0px;
+    color: white;
+}
+.inner-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1024px) {
+    .bg-color{
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+
+    .inner-container{
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .bg-color{
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .inner-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card{
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .bg-color{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .heading{
+        font-size: 1.5rem;
+    }
+
+    .button{
+        width: 100%;
+    }
+
+    .button2{
+        width: 100%;
+    }
+}

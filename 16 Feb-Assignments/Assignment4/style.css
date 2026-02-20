@@ -1,0 +1,192 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.bg-image{
+    background-image:url("https://wallpaperaccess.com/full/3202358.jpg");
+    height: 60vh;
+    width: 100vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-image h1{
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 35px;
+    width: 400px;
+    padding: 10px;
+}
+.bg-image button{
+    background-color: rgb(206, 137, 9);
+    color: white;
+    text-align: center;
+    height: 40px;
+    width: 80px;
+    margin: 10px;
+    border-width: 0px;
+}
+
+.heading{
+    color: navy;
+    padding: 20px;
+}
+.para{
+    padding: 20px;
+    width: 800px;
+}
+.image{
+    height: 400px;
+    width: 800px;
+    margin: 10px;
+}
+
+.middle-container{
+    display: flex;
+    justify-content: space-around;
+}
+.box1{
+    background-color: rgb(231, 193, 199);
+    margin: 10px;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+}
+.image2{
+    margin: 20px;
+    height: 200px;
+    width: 200px;
+}
+.box2{
+    background-color: rgb(191, 191, 250);
+    margin: 10px;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+}
+.box3{
+    background-color:rgb(243, 185, 243);
+    margin: 10px;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+}
+.box4{
+    background-color: rgb(231, 193, 199);
+    margin: 10px;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+}
+.box5{
+    background-color: rgb(245, 155, 168);
+    margin: 10px;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+}
+
+.inner-box{
+    display: flex;
+    flex-wrap: wrap;
+}
+.box-container{
+    display: flex;
+}
+
+.links{
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+}
+.links li{
+    list-style-type: none;
+}
+.links li a{
+    text-decoration: none;
+    padding: 20px;
+}
+footer h1{
+    color: navy;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 40px;
+}
+
+@media (max-width: 1024px) {
+    .para{
+        width: 90%;
+    }
+
+    .image{
+        width: 90%;
+        height: auto;
+    }
+
+    .middle-container{
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .box-container{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .bg-image h1{
+        width: 90%;
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .middle-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image{
+        width: 95%;
+    }
+
+    .inner-box{
+        justify-content: center;
+    }
+
+    .image2{
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bg-image{
+        height: auto;
+        padding: 40px 10px;
+        text-align: center;
+    }
+
+    .bg-image h1{
+        font-size: 18px;
+    }
+
+    .bg-image button{
+        width: 100px;
+    }
+
+    .links{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
